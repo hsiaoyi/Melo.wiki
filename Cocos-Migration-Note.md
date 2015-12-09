@@ -2,6 +2,10 @@
 * MELO_SUPPORT
 * ccdeirector
 * ccscene
+* cocos upgrade            
+open ~/.bash_profile             
+run setup.py                  
+source /Users/hsiaoyi/.bash_profile             
 
 # win32
 * libcocos2d proj add melo_support.props
