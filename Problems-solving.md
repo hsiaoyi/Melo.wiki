@@ -1,1 +1,1 @@
-Welcome to the Melo wiki!
+* Welcome to the Melo wiki!
