@@ -17,4 +17,6 @@ source /Users/hsiaoyi/.bash_profile
 # android
 1.  proj.android build_native.py build cocos libs
 2.  android studio build proj
-3.  adb install /bin/xxxx.apk
+3.  adb install /bin/xxxx.apk  
+          
+* cocos compile -p -android --android-studio
